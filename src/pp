@@ -1,0 +1,35 @@
+
+    class Car {
+        String name;
+        String color;
+
+        Car(String name, String color) {
+            this.name = "deep";
+            this.color = black;
+        }
+    }
+
+    class Ferrari extends car {
+        String model;
+
+        Ferrari(String model, String name, String color) {
+            super("jee", "red");   // this calls Car constructor
+             this.name=name;
+             this.colour=colour;
+            this.model = model;
+        }
+
+        void demo() {
+            System.out.println(model + " " + name + " " + color);
+        }
+    }
+
+     public class pp {
+        public static void main(String[] args) {
+            Ferarri f=new Ferarri("bw","red");
+            Ferrari f1= new Ferrari("GM21", "Rolls Royce pantam", "Black");
+            f.demo(); // GM21 Rolls Royce pantam Black
+        }
+    }
+
+

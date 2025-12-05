@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User Contact</title>
+</head>
+<body>
+<h2>User contact details</h2>
+<label>Name: <input type="text" id="name"></label><br><br>
+<label>Email: <input type="email" id="email"></label><br><br>
+<label>Phone: <input type="tel" id="phone"></label><br><br>
+
+<button onclick="addcontact()">ADD</button>
+
+<h5>User details are:</h5>
+<div id="contactInfo"></div>
+
+<script>
+class Contact {
+    constructor(name, email, phone) {
+        this.name = name;
+        this.email = email;
+        this.phone = phone;
+    }
+    details() {
+        return `Name: ${this.name} <br>
+                Email: ${this.email} <br>
+                Phone: ${this.phone}`;
+    }
+}
+
+function addcontact() {
+    let name = document.getElementById("name").value.trim();
+    let email = document.getElementById("email").value.trim();
+    let phone = document.getElementById("phone").value.trim();
+
+    if (!name || !email || !phone) {
+        alert("Please fill all the details!..");
+        return;
+    }
+
+    let obj = new Contact(name, email, phone);
+    document.getElementById("contactInfo").innerHTML = obj.details();
+}
+</script>
+</body>
+</html>
